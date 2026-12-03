@@ -16,6 +16,7 @@ class bcuserpasswordcheckInfo
         return array(
             'Name' => "<a href='http://bitbucket.org/brookinsconsulting/bcuserpasswordcheck'>BC User Password Check</a>",
             'Version' => "1.2.0",
+            'Official status' => "Approved",
             'Copyright' => "Copyright (C) 1999 - 2015 <a href='http://brookinsconsulting.com'>Brookins Consulting</a>, <a href='http://thinkcreative.com'>Think Creative</a> and <a href='http://ez.no'>eZ Systems</a>",
             'Author' => "Think Creative",
             'License' => "GNU General Public License v2.0"

@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/bcuserpasswordcheck",
+    "description": "BC User Password Check is a true eZ Publish extension that provides a login handler, module view replacement for user/login to provide for additional login user",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/bcuserpasswordcheck",
+    "authors": [
+        {
+            "name": "brookinsconsulting",
+            "homepage": "https://github.com/brookinsconsulting",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/bcuserpasswordcheck/issues",
+        "source": "https://github.com/se7enxweb/bcuserpasswordcheck"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "bcuserpasswordcheck",
+        "exponential-extension-name": "bcuserpasswordcheck",
+        "ezpublish-legacy-extension-name": "bcuserpasswordcheck"
+    }
+}
